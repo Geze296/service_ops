@@ -5,6 +5,7 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
+  "equipment_section",
   "customer",
   "customer_site",
   "equipment_name",
@@ -69,12 +70,17 @@
    "fieldtype": "Select",
    "label": "Status",
    "options": "Active\nInactive\nUnder Maintenance"
+  },
+  {
+   "fieldname": "equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Equipment"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-04-17 17:45:58.814343",
+ "modified": "2026-04-18 13:14:16.389334",
  "modified_by": "Administrator",
  "module": "Service Ops",
  "name": "Equipment",

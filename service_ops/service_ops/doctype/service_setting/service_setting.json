@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-04-18 13:21:12.199050",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "service_setting_section",
+  "default_response_hours",
+  "default_resolution_hours",
+  "auto_create_follow_up",
+  "dispatch_email"
+ ],
+ "fields": [
+  {
+   "fieldname": "service_setting_section",
+   "fieldtype": "Section Break",
+   "label": "Service Setting "
+  },
+  {
+   "fieldname": "default_response_hours",
+   "fieldtype": "Int",
+   "label": "Default Response Hours"
+  },
+  {
+   "fieldname": "default_resolution_hours",
+   "fieldtype": "Int",
+   "label": "Default Resolution Hours "
+  },
+  {
+   "default": "0",
+   "fieldname": "auto_create_follow_up",
+   "fieldtype": "Check",
+   "label": "Auto Create Follow Up"
+  },
+  {
+   "fieldname": "dispatch_email",
+   "fieldtype": "Data",
+   "label": "Dispatch Email"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-04-18 13:23:57.565231",
+ "modified_by": "Administrator",
+ "module": "Service Ops",
+ "name": "Service Setting",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

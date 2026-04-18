@@ -1,0 +1,125 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-04-18 14:25:37.391831",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "service_ticket",
+  "technician",
+  "technician_user",
+  "scheduled_start",
+  "scheduled_end",
+  "actual_end",
+  "status",
+  "checklist",
+  "parts_used",
+  "labor_hours",
+  "total_parts_cost",
+  "visit_summary",
+  "follow_up_required"
+ ],
+ "fields": [
+  {
+   "fieldname": "service_ticket",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Service Ticket",
+   "options": "Service Ticket",
+   "reqd": 1
+  },
+  {
+   "fieldname": "technician",
+   "fieldtype": "Link",
+   "label": "Technician",
+   "options": "Technician"
+  },
+  {
+   "fieldname": "technician_user",
+   "fieldtype": "Link",
+   "label": "Technician User",
+   "options": "User"
+  },
+  {
+   "fieldname": "scheduled_start",
+   "fieldtype": "Datetime",
+   "label": "Scheduled Start"
+  },
+  {
+   "fieldname": "scheduled_end",
+   "fieldtype": "Datetime",
+   "label": "Scheduled End"
+  },
+  {
+   "fieldname": "actual_end",
+   "fieldtype": "Datetime",
+   "label": "Actual End"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nAssigned\nIn Progress\nCompleted\nClosed"
+  },
+  {
+   "fieldname": "checklist",
+   "fieldtype": "Table",
+   "label": "Checklist",
+   "options": "Work Order Checklist"
+  },
+  {
+   "fieldname": "parts_used",
+   "fieldtype": "Table",
+   "label": "Parts Used",
+   "options": "Parts Used"
+  },
+  {
+   "fieldname": "labor_hours",
+   "fieldtype": "Float",
+   "label": "Labor Hours"
+  },
+  {
+   "fieldname": "total_parts_cost",
+   "fieldtype": "Currency",
+   "label": "Total Parts Cost"
+  },
+  {
+   "fieldname": "visit_summary",
+   "fieldtype": "Small Text",
+   "label": "Visit Summary"
+  },
+  {
+   "default": "0",
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow Up Required"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-18 14:33:21.954074",
+ "modified_by": "Administrator",
+ "module": "Service Ops",
+ "name": "Work Order",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
