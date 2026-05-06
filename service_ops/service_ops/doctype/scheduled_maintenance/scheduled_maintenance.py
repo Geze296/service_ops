@@ -14,7 +14,12 @@ class ScheduledMaintenance(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
+		equipment: DF.Link | None
+		generated_on: DF.Datetime | None
 		maintenance_plan: DF.Link | None
+		scheduled_date: DF.Date | None
+		status: DF.Literal["Planned", "Assigned", "Completed", "Skipped"]
+		technician: DF.Link | None
 	# end: auto-generated types
 
 	pass

@@ -5,7 +5,12 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "maintenance_plan"
+  "maintenance_plan",
+  "equipment",
+  "technician",
+  "scheduled_date",
+  "status",
+  "generated_on"
  ],
  "fields": [
   {
@@ -13,12 +18,40 @@
    "fieldtype": "Link",
    "label": "Maintenance Plan",
    "options": "Preventive Maintenance"
+  },
+  {
+   "fieldname": "equipment",
+   "fieldtype": "Link",
+   "label": "Equipment",
+   "options": "Equipment"
+  },
+  {
+   "fieldname": "technician",
+   "fieldtype": "Link",
+   "label": "Technician",
+   "options": "Technician"
+  },
+  {
+   "fieldname": "scheduled_date",
+   "fieldtype": "Date",
+   "label": "Scheduled Date"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nAssigned\nCompleted\nSkipped"
+  },
+  {
+   "fieldname": "generated_on",
+   "fieldtype": "Datetime",
+   "label": "Generated On"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-04-18 14:37:44.329745",
+ "modified": "2026-04-18 14:45:18.936838",
  "modified_by": "Administrator",
  "module": "Service Ops",
  "name": "Scheduled Maintenance",

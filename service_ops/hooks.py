@@ -5,6 +5,31 @@ app_description = "Field Service and Preventive maintenance"
 app_email = "gezahegngulilat1@gmail.com"
 app_license = "mit"
 
+
+
+
+scheduler_events = {
+    "hourly": [
+        "service_ops.jobs.sla.process_sla_breaches"
+    ],
+    "daily": [
+        "service_ops.jobs.maintenance.generate_scheduled_visits",
+        "service_ops.jobs.digest.send_manager_digest"
+    ]
+}
+
+permission_query_conditions = {
+    "Service Ticket": "service_ops.permissions.service_ticket_query",
+    "Work Order": "service_ops.permissions.work_order_query"
+}
+
+fixtures = [
+    "Workflow",
+    "Role",
+    "Web Form",
+    "Report"
+]
+
 # Apps
 # ------------------
 
